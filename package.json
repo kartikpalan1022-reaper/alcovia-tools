@@ -1,0 +1,14 @@
+{
+  "name": "alcovia-tool-layer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HTTP tool layer for the Alcovia AI assistant (take-home assignment).",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
